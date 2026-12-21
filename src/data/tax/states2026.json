@@ -1,0 +1,1949 @@
+{
+ "year": 2026,
+ "source": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+ "states": {
+  "AL": {
+   "name": "Alabama",
+   "single": [
+    [
+     0.0,
+     0.02
+    ],
+    [
+     500.0,
+     0.04
+    ],
+    [
+     3000.0,
+     0.05
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.02
+    ],
+    [
+     1000.0,
+     0.04
+    ],
+    [
+     6000.0,
+     0.05
+    ]
+   ],
+   "stdSingle": 3000.0,
+   "stdMarried": 8500.0,
+   "exSingle": 1500.0,
+   "exMarried": 3000.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "AK": {
+   "name": "Alaska",
+   "single": [],
+   "married": [],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": true,
+   "note": ""
+  },
+  "AZ": {
+   "name": "Arizona",
+   "single": [
+    [
+     0.0,
+     0.025
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.025
+    ]
+   ],
+   "stdSingle": 8350.0,
+   "stdMarried": 16700.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "AR": {
+   "name": "Arkansas",
+   "single": [
+    [
+     0.0,
+     0.02
+    ],
+    [
+     4600.0,
+     0.039
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.02
+    ],
+    [
+     4600.0,
+     0.039
+    ]
+   ],
+   "stdSingle": 2470.0,
+   "stdMarried": 4940.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 29.0,
+   "creditMarried": 58.0,
+   "none": false,
+   "note": ""
+  },
+  "CA": {
+   "name": "California",
+   "single": [
+    [
+     0.0,
+     0.01
+    ],
+    [
+     11079.0,
+     0.02
+    ],
+    [
+     26264.0,
+     0.04
+    ],
+    [
+     41452.0,
+     0.06
+    ],
+    [
+     57542.0,
+     0.08
+    ],
+    [
+     72724.0,
+     0.09300000000000001
+    ],
+    [
+     371479.0,
+     0.10300000000000001
+    ],
+    [
+     445771.0,
+     0.113
+    ],
+    [
+     742953.0,
+     0.12300000000000001
+    ],
+    [
+     1000000.0,
+     0.133
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.01
+    ],
+    [
+     22158.0,
+     0.02
+    ],
+    [
+     52528.0,
+     0.04
+    ],
+    [
+     82904.0,
+     0.06
+    ],
+    [
+     115084.0,
+     0.08
+    ],
+    [
+     145448.0,
+     0.09300000000000001
+    ],
+    [
+     742958.0,
+     0.10300000000000001
+    ],
+    [
+     891542.0,
+     0.113
+    ],
+    [
+     1000000.0,
+     0.12300000000000001
+    ],
+    [
+     1485906.0,
+     0.133
+    ]
+   ],
+   "stdSingle": 5540.0,
+   "stdMarried": 11080.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 153.0,
+   "creditMarried": 306.0,
+   "none": false,
+   "note": ""
+  },
+  "CO": {
+   "name": "Colorado",
+   "single": [
+    [
+     0.0,
+     0.044000000000000004
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.044000000000000004
+    ]
+   ],
+   "stdSingle": 16100.0,
+   "stdMarried": 32200.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "CT": {
+   "name": "Connecticut",
+   "single": [
+    [
+     0.0,
+     0.02
+    ],
+    [
+     10000.0,
+     0.045
+    ],
+    [
+     50000.0,
+     0.055
+    ],
+    [
+     100000.0,
+     0.06
+    ],
+    [
+     200000.0,
+     0.065
+    ],
+    [
+     250000.0,
+     0.069
+    ],
+    [
+     500000.0,
+     0.0699
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.02
+    ],
+    [
+     20000.0,
+     0.045
+    ],
+    [
+     100000.0,
+     0.055
+    ],
+    [
+     200000.0,
+     0.06
+    ],
+    [
+     400000.0,
+     0.065
+    ],
+    [
+     500000.0,
+     0.069
+    ],
+    [
+     1000000.0,
+     0.0699
+    ]
+   ],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 15000.0,
+   "exMarried": 24000.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "DE": {
+   "name": "Delaware",
+   "single": [
+    [
+     2000.0,
+     0.022000000000000002
+    ],
+    [
+     5000.0,
+     0.039
+    ],
+    [
+     10000.0,
+     0.048
+    ],
+    [
+     20000.0,
+     0.052000000000000005
+    ],
+    [
+     25000.0,
+     0.0555
+    ],
+    [
+     60000.0,
+     0.066
+    ]
+   ],
+   "married": [
+    [
+     2000.0,
+     0.022000000000000002
+    ],
+    [
+     5000.0,
+     0.039
+    ],
+    [
+     10000.0,
+     0.048
+    ],
+    [
+     20000.0,
+     0.052000000000000005
+    ],
+    [
+     25000.0,
+     0.0555
+    ],
+    [
+     60000.0,
+     0.066
+    ]
+   ],
+   "stdSingle": 3250.0,
+   "stdMarried": 6500.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 110.0,
+   "creditMarried": 220.0,
+   "none": false,
+   "note": ""
+  },
+  "FL": {
+   "name": "Florida",
+   "single": [],
+   "married": [],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": true,
+   "note": ""
+  },
+  "GA": {
+   "name": "Georgia",
+   "single": [
+    [
+     0.0,
+     0.0519
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.0519
+    ]
+   ],
+   "stdSingle": 12000.0,
+   "stdMarried": 24000.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "HI": {
+   "name": "Hawaii",
+   "single": [
+    [
+     0.0,
+     0.013999999999999999
+    ],
+    [
+     9600.0,
+     0.032
+    ],
+    [
+     14400.0,
+     0.055
+    ],
+    [
+     19200.0,
+     0.064
+    ],
+    [
+     24000.0,
+     0.068
+    ],
+    [
+     36000.0,
+     0.07200000000000001
+    ],
+    [
+     48000.0,
+     0.076
+    ],
+    [
+     125000.0,
+     0.079
+    ],
+    [
+     175000.0,
+     0.0825
+    ],
+    [
+     225000.0,
+     0.09
+    ],
+    [
+     275000.0,
+     0.1
+    ],
+    [
+     325000.0,
+     0.11
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.013999999999999999
+    ],
+    [
+     19200.0,
+     0.032
+    ],
+    [
+     28800.0,
+     0.055
+    ],
+    [
+     38400.0,
+     0.064
+    ],
+    [
+     48000.0,
+     0.068
+    ],
+    [
+     72000.0,
+     0.07200000000000001
+    ],
+    [
+     96000.0,
+     0.076
+    ],
+    [
+     250000.0,
+     0.079
+    ],
+    [
+     350000.0,
+     0.0825
+    ],
+    [
+     450000.0,
+     0.09
+    ],
+    [
+     550000.0,
+     0.1
+    ],
+    [
+     650000.0,
+     0.11
+    ]
+   ],
+   "stdSingle": 4400.0,
+   "stdMarried": 8800.0,
+   "exSingle": 1144.0,
+   "exMarried": 2288.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "ID": {
+   "name": "Idaho",
+   "single": [
+    [
+     4811.0,
+     0.053
+    ]
+   ],
+   "married": [
+    [
+     9622.0,
+     0.053
+    ]
+   ],
+   "stdSingle": 16100.0,
+   "stdMarried": 32200.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "IL": {
+   "name": "Illinois",
+   "single": [
+    [
+     0.0,
+     0.0495
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.0495
+    ]
+   ],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 2925.0,
+   "exMarried": 5850.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "IN": {
+   "name": "Indiana",
+   "single": [
+    [
+     0.0,
+     0.029500000000000002
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.029500000000000002
+    ]
+   ],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 1000.0,
+   "exMarried": 2000.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "IA": {
+   "name": "Iowa",
+   "single": [
+    [
+     0.0,
+     0.038
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.038
+    ]
+   ],
+   "stdSingle": 16100.0,
+   "stdMarried": 32200.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 40.0,
+   "creditMarried": 80.0,
+   "none": false,
+   "note": ""
+  },
+  "KS": {
+   "name": "Kansas",
+   "single": [
+    [
+     0.0,
+     0.052000000000000005
+    ],
+    [
+     23000.0,
+     0.0558
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.052000000000000005
+    ],
+    [
+     46000.0,
+     0.0558
+    ]
+   ],
+   "stdSingle": 3605.0,
+   "stdMarried": 8240.0,
+   "exSingle": 9160.0,
+   "exMarried": 18320.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "KY": {
+   "name": "Kentucky",
+   "single": [
+    [
+     0.0,
+     0.035
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.035
+    ]
+   ],
+   "stdSingle": 3360.0,
+   "stdMarried": 3360.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "LA": {
+   "name": "Louisiana",
+   "single": [
+    [
+     0.0,
+     0.03
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.03
+    ]
+   ],
+   "stdSingle": 12875.0,
+   "stdMarried": 25750.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "ME": {
+   "name": "Maine",
+   "single": [
+    [
+     0.0,
+     0.057999999999999996
+    ],
+    [
+     27399.0,
+     0.0675
+    ],
+    [
+     64849.0,
+     0.07150000000000001
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.057999999999999996
+    ],
+    [
+     54849.0,
+     0.0675
+    ],
+    [
+     129749.0,
+     0.07150000000000001
+    ]
+   ],
+   "stdSingle": 8350.0,
+   "stdMarried": 16700.0,
+   "exSingle": 5300.0,
+   "exMarried": 10600.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "MD": {
+   "name": "Maryland",
+   "single": [
+    [
+     0.0,
+     0.02
+    ],
+    [
+     1000.0,
+     0.03
+    ],
+    [
+     2000.0,
+     0.04
+    ],
+    [
+     3000.0,
+     0.0475
+    ],
+    [
+     100000.0,
+     0.05
+    ],
+    [
+     125000.0,
+     0.0525
+    ],
+    [
+     150000.0,
+     0.055
+    ],
+    [
+     250000.0,
+     0.0575
+    ],
+    [
+     500000.0,
+     0.0625
+    ],
+    [
+     1000000.0,
+     0.065
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.02
+    ],
+    [
+     1000.0,
+     0.03
+    ],
+    [
+     2000.0,
+     0.04
+    ],
+    [
+     3000.0,
+     0.0475
+    ],
+    [
+     150000.0,
+     0.05
+    ],
+    [
+     175000.0,
+     0.0525
+    ],
+    [
+     225000.0,
+     0.055
+    ],
+    [
+     300000.0,
+     0.0575
+    ],
+    [
+     600000.0,
+     0.0625
+    ],
+    [
+     1200000.0,
+     0.065
+    ]
+   ],
+   "stdSingle": 3350.0,
+   "stdMarried": 6700.0,
+   "exSingle": 3200.0,
+   "exMarried": 6400.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "MA": {
+   "name": "Massachusetts",
+   "single": [
+    [
+     0.0,
+     0.05
+    ],
+    [
+     1083150.0,
+     0.09
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.05
+    ],
+    [
+     1083150.0,
+     0.09
+    ]
+   ],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 4400.0,
+   "exMarried": 8800.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "MI": {
+   "name": "Michigan",
+   "single": [
+    [
+     0.0,
+     0.0425
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.0425
+    ]
+   ],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 5900.0,
+   "exMarried": 11800.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "MN": {
+   "name": "Minnesota",
+   "single": [
+    [
+     0.0,
+     0.0535
+    ],
+    [
+     33310.0,
+     0.068
+    ],
+    [
+     109430.0,
+     0.0785
+    ],
+    [
+     203150.0,
+     0.09849999999999999
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.0535
+    ],
+    [
+     48700.0,
+     0.068
+    ],
+    [
+     193480.0,
+     0.0785
+    ],
+    [
+     337930.0,
+     0.09849999999999999
+    ]
+   ],
+   "stdSingle": 15300.0,
+   "stdMarried": 30600.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "MS": {
+   "name": "Mississippi",
+   "single": [
+    [
+     10000.0,
+     0.04
+    ]
+   ],
+   "married": [
+    [
+     10000.0,
+     0.04
+    ]
+   ],
+   "stdSingle": 2300.0,
+   "stdMarried": 4600.0,
+   "exSingle": 6000.0,
+   "exMarried": 12000.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "MO": {
+   "name": "Missouri",
+   "single": [
+    [
+     1348.0,
+     0.02
+    ],
+    [
+     2696.0,
+     0.025
+    ],
+    [
+     4044.0,
+     0.03
+    ],
+    [
+     5392.0,
+     0.035
+    ],
+    [
+     6740.0,
+     0.04
+    ],
+    [
+     8088.0,
+     0.045
+    ],
+    [
+     9436.0,
+     0.047
+    ]
+   ],
+   "married": [
+    [
+     1348.0,
+     0.02
+    ],
+    [
+     2696.0,
+     0.025
+    ],
+    [
+     4044.0,
+     0.03
+    ],
+    [
+     5392.0,
+     0.035
+    ],
+    [
+     6740.0,
+     0.04
+    ],
+    [
+     8088.0,
+     0.045
+    ],
+    [
+     9436.0,
+     0.047
+    ]
+   ],
+   "stdSingle": 16100.0,
+   "stdMarried": 32200.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "MT": {
+   "name": "Montana",
+   "single": [
+    [
+     0.0,
+     0.047
+    ],
+    [
+     47500.0,
+     0.0565
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.047
+    ],
+    [
+     95000.0,
+     0.0565
+    ]
+   ],
+   "stdSingle": 16100.0,
+   "stdMarried": 32200.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "NE": {
+   "name": "Nebraska",
+   "single": [
+    [
+     0.0,
+     0.0246
+    ],
+    [
+     4130.0,
+     0.0351
+    ],
+    [
+     24760.0,
+     0.0455
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.0246
+    ],
+    [
+     8250.0,
+     0.0351
+    ],
+    [
+     49530.0,
+     0.0455
+    ]
+   ],
+   "stdSingle": 8850.0,
+   "stdMarried": 17700.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 176.0,
+   "creditMarried": 352.0,
+   "none": false,
+   "note": ""
+  },
+  "NV": {
+   "name": "Nevada",
+   "single": [],
+   "married": [],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": true,
+   "note": ""
+  },
+  "NH": {
+   "name": "New Hampshire",
+   "single": [],
+   "married": [],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": true,
+   "note": ""
+  },
+  "NJ": {
+   "name": "New Jersey",
+   "single": [
+    [
+     0.0,
+     0.013999999999999999
+    ],
+    [
+     20000.0,
+     0.0175
+    ],
+    [
+     35000.0,
+     0.035
+    ],
+    [
+     40000.0,
+     0.0553
+    ],
+    [
+     75000.0,
+     0.0637
+    ],
+    [
+     500000.0,
+     0.0897
+    ],
+    [
+     1000000.0,
+     0.1075
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.013999999999999999
+    ],
+    [
+     20000.0,
+     0.0175
+    ],
+    [
+     50000.0,
+     0.0245
+    ],
+    [
+     70000.0,
+     0.035
+    ],
+    [
+     80000.0,
+     0.0553
+    ],
+    [
+     150000.0,
+     0.0637
+    ],
+    [
+     500000.0,
+     0.0897
+    ],
+    [
+     1000000.0,
+     0.1075
+    ]
+   ],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 1000.0,
+   "exMarried": 2000.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "NM": {
+   "name": "New Mexico",
+   "single": [
+    [
+     0.0,
+     0.015
+    ],
+    [
+     5500.0,
+     0.032
+    ],
+    [
+     16500.0,
+     0.043
+    ],
+    [
+     33500.0,
+     0.047
+    ],
+    [
+     66500.0,
+     0.049
+    ],
+    [
+     210000.0,
+     0.059000000000000004
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.015
+    ],
+    [
+     8000.0,
+     0.032
+    ],
+    [
+     25000.0,
+     0.043
+    ],
+    [
+     50000.0,
+     0.047
+    ],
+    [
+     100000.0,
+     0.049
+    ],
+    [
+     315000.0,
+     0.059000000000000004
+    ]
+   ],
+   "stdSingle": 16100.0,
+   "stdMarried": 32200.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "NY": {
+   "name": "New York",
+   "single": [
+    [
+     0.0,
+     0.039
+    ],
+    [
+     8500.0,
+     0.044000000000000004
+    ],
+    [
+     11700.0,
+     0.051500000000000004
+    ],
+    [
+     13900.0,
+     0.054000000000000006
+    ],
+    [
+     80650.0,
+     0.059000000000000004
+    ],
+    [
+     215400.0,
+     0.06849999999999999
+    ],
+    [
+     1077550.0,
+     0.0965
+    ],
+    [
+     5000000.0,
+     0.10300000000000001
+    ],
+    [
+     25000000.0,
+     0.109
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.039
+    ],
+    [
+     17150.0,
+     0.044000000000000004
+    ],
+    [
+     23600.0,
+     0.051500000000000004
+    ],
+    [
+     27900.0,
+     0.054000000000000006
+    ],
+    [
+     161550.0,
+     0.059000000000000004
+    ],
+    [
+     323200.0,
+     0.06849999999999999
+    ],
+    [
+     2155350.0,
+     0.0965
+    ],
+    [
+     5000000.0,
+     0.10300000000000001
+    ],
+    [
+     25000000.0,
+     0.109
+    ]
+   ],
+   "stdSingle": 8000.0,
+   "stdMarried": 16050.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "NC": {
+   "name": "North Carolina",
+   "single": [
+    [
+     0.0,
+     0.039900000000000005
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.039900000000000005
+    ]
+   ],
+   "stdSingle": 12750.0,
+   "stdMarried": 25500.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "ND": {
+   "name": "North Dakota",
+   "single": [
+    [
+     48475.0,
+     0.0195
+    ],
+    [
+     244825.0,
+     0.025
+    ]
+   ],
+   "married": [
+    [
+     80975.0,
+     0.0195
+    ],
+    [
+     298075.0,
+     0.025
+    ]
+   ],
+   "stdSingle": 16100.0,
+   "stdMarried": 32200.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "OH": {
+   "name": "Ohio",
+   "single": [
+    [
+     26050.0,
+     0.0275
+    ]
+   ],
+   "married": [
+    [
+     26050.0,
+     0.0275
+    ]
+   ],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 2400.0,
+   "exMarried": 4800.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "OK": {
+   "name": "Oklahoma",
+   "single": [
+    [
+     3750.0,
+     0.025
+    ],
+    [
+     4900.0,
+     0.035
+    ],
+    [
+     7200.0,
+     0.045
+    ]
+   ],
+   "married": [
+    [
+     7500.0,
+     0.025
+    ],
+    [
+     9800.0,
+     0.035
+    ],
+    [
+     14400.0,
+     0.045
+    ]
+   ],
+   "stdSingle": 6350.0,
+   "stdMarried": 12700.0,
+   "exSingle": 1000.0,
+   "exMarried": 2000.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "OR": {
+   "name": "Oregon",
+   "single": [
+    [
+     0.0,
+     0.0475
+    ],
+    [
+     4550.0,
+     0.0675
+    ],
+    [
+     11400.0,
+     0.0875
+    ],
+    [
+     125000.0,
+     0.099
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.0475
+    ],
+    [
+     9100.0,
+     0.0675
+    ],
+    [
+     22800.0,
+     0.0875
+    ],
+    [
+     250000.0,
+     0.099
+    ]
+   ],
+   "stdSingle": 2910.0,
+   "stdMarried": 5820.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 256.0,
+   "creditMarried": 512.0,
+   "none": false,
+   "note": ""
+  },
+  "PA": {
+   "name": "Pennsylvania",
+   "single": [
+    [
+     0.0,
+     0.030699999999999998
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.030699999999999998
+    ]
+   ],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "RI": {
+   "name": "Rhode Island",
+   "single": [
+    [
+     0.0,
+     0.0375
+    ],
+    [
+     82050.0,
+     0.0475
+    ],
+    [
+     186450.0,
+     0.0599
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.0375
+    ],
+    [
+     82050.0,
+     0.0475
+    ],
+    [
+     186450.0,
+     0.0599
+    ]
+   ],
+   "stdSingle": 11200.0,
+   "stdMarried": 22400.0,
+   "exSingle": 5250.0,
+   "exMarried": 10500.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "SC": {
+   "name": "South Carolina",
+   "single": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     3640.0,
+     0.03
+    ],
+    [
+     18230.0,
+     0.06
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     3640.0,
+     0.03
+    ],
+    [
+     18230.0,
+     0.06
+    ]
+   ],
+   "stdSingle": 8350.0,
+   "stdMarried": 16700.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "SD": {
+   "name": "South Dakota",
+   "single": [],
+   "married": [],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": true,
+   "note": ""
+  },
+  "TN": {
+   "name": "Tennessee",
+   "single": [],
+   "married": [],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": true,
+   "note": ""
+  },
+  "TX": {
+   "name": "Texas",
+   "single": [],
+   "married": [],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": true,
+   "note": ""
+  },
+  "UT": {
+   "name": "Utah",
+   "single": [
+    [
+     0.0,
+     0.045
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.045
+    ]
+   ],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 966.0,
+   "creditMarried": 1932.0,
+   "none": false,
+   "note": ""
+  },
+  "VT": {
+   "name": "Vermont",
+   "single": [
+    [
+     0.0,
+     0.0335
+    ],
+    [
+     49400.0,
+     0.066
+    ],
+    [
+     119700.0,
+     0.076
+    ],
+    [
+     249700.0,
+     0.0875
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.0335
+    ],
+    [
+     82500.0,
+     0.066
+    ],
+    [
+     199450.0,
+     0.076
+    ],
+    [
+     304000.0,
+     0.0875
+    ]
+   ],
+   "stdSingle": 7650.0,
+   "stdMarried": 15300.0,
+   "exSingle": 5300.0,
+   "exMarried": 10600.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "VA": {
+   "name": "Virginia",
+   "single": [
+    [
+     0.0,
+     0.02
+    ],
+    [
+     3000.0,
+     0.03
+    ],
+    [
+     5000.0,
+     0.05
+    ],
+    [
+     17000.0,
+     0.0575
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.02
+    ],
+    [
+     3000.0,
+     0.03
+    ],
+    [
+     5000.0,
+     0.05
+    ],
+    [
+     17000.0,
+     0.0575
+    ]
+   ],
+   "stdSingle": 8750.0,
+   "stdMarried": 17500.0,
+   "exSingle": 930.0,
+   "exMarried": 1860.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "WA": {
+   "name": "Washington",
+   "single": [],
+   "married": [],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": true,
+   "note": "No tax on wages; taxes long-term capital gains only."
+  },
+  "WV": {
+   "name": "West Virginia",
+   "single": [
+    [
+     0.0,
+     0.0222
+    ],
+    [
+     10000.0,
+     0.0296
+    ],
+    [
+     25000.0,
+     0.0333
+    ],
+    [
+     40000.0,
+     0.0444
+    ],
+    [
+     60000.0,
+     0.0482
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.0222
+    ],
+    [
+     10000.0,
+     0.0296
+    ],
+    [
+     25000.0,
+     0.0333
+    ],
+    [
+     40000.0,
+     0.0444
+    ],
+    [
+     60000.0,
+     0.0482
+    ]
+   ],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 2000.0,
+   "exMarried": 4000.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "WI": {
+   "name": "Wisconsin",
+   "single": [
+    [
+     0.0,
+     0.035
+    ],
+    [
+     15110.0,
+     0.044000000000000004
+    ],
+    [
+     51950.0,
+     0.053
+    ],
+    [
+     332720.0,
+     0.0765
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.035
+    ],
+    [
+     20150.0,
+     0.044000000000000004
+    ],
+    [
+     69260.0,
+     0.053
+    ],
+    [
+     443630.0,
+     0.0765
+    ]
+   ],
+   "stdSingle": 13960.0,
+   "stdMarried": 25840.0,
+   "exSingle": 700.0,
+   "exMarried": 1400.0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  },
+  "WY": {
+   "name": "Wyoming",
+   "single": [],
+   "married": [],
+   "stdSingle": 0,
+   "stdMarried": 0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": true,
+   "note": ""
+  },
+  "DC": {
+   "name": "Washington DC",
+   "single": [
+    [
+     0.0,
+     0.04
+    ],
+    [
+     10000.0,
+     0.06
+    ],
+    [
+     40000.0,
+     0.065
+    ],
+    [
+     60000.0,
+     0.085
+    ],
+    [
+     250000.0,
+     0.0925
+    ],
+    [
+     500000.0,
+     0.0975
+    ],
+    [
+     1000000.0,
+     0.1075
+    ]
+   ],
+   "married": [
+    [
+     0.0,
+     0.04
+    ],
+    [
+     10000.0,
+     0.06
+    ],
+    [
+     40000.0,
+     0.065
+    ],
+    [
+     60000.0,
+     0.085
+    ],
+    [
+     250000.0,
+     0.0925
+    ],
+    [
+     500000.0,
+     0.0975
+    ],
+    [
+     1000000.0,
+     0.1075
+    ]
+   ],
+   "stdSingle": 16100.0,
+   "stdMarried": 32200.0,
+   "exSingle": 0,
+   "exMarried": 0,
+   "creditSingle": 0,
+   "creditMarried": 0,
+   "none": false,
+   "note": ""
+  }
+ }
+}

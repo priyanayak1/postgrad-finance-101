@@ -1,0 +1,236 @@
+@import '@fontsource/pt-serif-caption/400.css';
+@import '@fontsource/pt-serif-caption/400-italic.css';
+@import '@fontsource/pt-mono/400.css';
+
+/* ---------- Botanical & Calm tokens ---------- */
+:root {
+  --paper: #f7f3ea;
+  --paper-2: #efe9dc;
+  --ink: #2e3a2f;
+  --ink-soft: #4d5a4e;
+  --rule: #c9c1ae;
+  --moss: #3f5a3c;
+  --sage: #9cb59a;
+  --sage-soft: #dce7da;
+  --eucalyptus: #6e9c94;
+  --eucalyptus-soft: #d6e6e2;
+  --terracotta: #c8664a;
+  --terracotta-ink: #8e3f2a;
+  --clay: #e8c9b5;
+  --dusty-rose: #d99a9e;
+  --rose-soft: #f2dcdc;
+  --pollen: #e2b54b;
+  --pollen-soft: #f6e7bf;
+  --lavender: #a99bc4;
+  --lavender-soft: #e3def0;
+  --sky: #a9c9da;
+  --sky-soft: #dde9f0;
+
+  /* money semantics used by every figure */
+  --c-pretax: var(--sky);
+  --c-roth: var(--sage);
+  --c-aftertax: var(--lavender);
+  --c-hsa: var(--eucalyptus);
+  --c-employer: var(--pollen);
+  --c-tax: var(--terracotta);
+  --c-ira: var(--dusty-rose);
+  --c-taxable: var(--clay);
+
+  --serif: 'PT Serif Caption', Georgia, 'Times New Roman', serif;
+  --mono: 'PT Mono', ui-monospace, Menlo, monospace;
+
+  --measure: 42rem;
+  --wide: 62rem;
+  --stroke: 1.4px;
+  --radius: 3px;
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* PT Serif Caption has no bold: hierarchy comes from size, spacing, color, and small caps. */
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0 0 0.5em;
+  color: var(--moss);
+}
+h1 {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  letter-spacing: -0.01em;
+}
+h2 {
+  font-size: 1.75rem;
+  margin-top: 2.2rem;
+}
+h3 {
+  font-size: 1.25rem;
+  margin-top: 1.6rem;
+  color: var(--ink);
+}
+h4 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ink-soft);
+}
+strong,
+b {
+  font-weight: 400;
+  font-style: italic;
+  color: var(--moss);
+}
+em {
+  font-style: italic;
+}
+p {
+  margin: 0 0 1em;
+}
+a {
+  color: var(--moss);
+  text-decoration-color: var(--sage);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+a:hover {
+  color: var(--terracotta-ink);
+  text-decoration-color: var(--terracotta);
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--terracotta);
+  outline-offset: 2px;
+}
+hr {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 2rem 0;
+}
+.num,
+code,
+kbd {
+  font-family: var(--mono);
+  font-size: 0.92em;
+}
+small,
+.small {
+  font-size: 0.82rem;
+}
+.muted {
+  color: var(--ink-soft);
+}
+.smallcaps {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+}
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- buttons & inputs ---------- */
+button,
+.btn {
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--ink);
+  background: var(--paper);
+  border: var(--stroke) solid var(--ink);
+  border-radius: var(--radius);
+  padding: 0.45rem 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: background 0.15s, transform 0.1s;
+}
+button:hover,
+.btn:hover {
+  background: var(--paper-2);
+  color: var(--ink);
+}
+button:active {
+  transform: translateY(1px);
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.btn-primary {
+  background: var(--moss);
+  color: var(--paper);
+  border-color: var(--moss);
+}
+.btn-primary:hover {
+  background: #344b31;
+  color: var(--paper);
+}
+.btn-quiet {
+  border-color: transparent;
+  background: transparent;
+  text-decoration: underline;
+  text-decoration-color: var(--sage);
+  padding-inline: 0.3rem;
+}
+
+input[type='number'],
+input[type='text'],
+select {
+  font: inherit;
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  color: var(--ink);
+  background: #fffdf7;
+  border: 1px solid var(--rule);
+  border-bottom: var(--stroke) solid var(--ink);
+  border-radius: 0;
+  padding: 0.35rem 0.5rem;
+  width: 100%;
+}
+select {
+  font-family: var(--serif);
+}
+input[type='range'] {
+  width: 100%;
+  accent-color: var(--moss);
+}
+input[type='checkbox'] {
+  accent-color: var(--moss);
+  width: 1rem;
+  height: 1rem;
+}
+label {
+  display: block;
+}
