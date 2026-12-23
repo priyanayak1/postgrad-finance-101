@@ -169,24 +169,43 @@ function ProRataExample() {
 
 function Lesson() {
   const l = LIMITS[DEFAULT_YEAR]
+  const l26 = LIMITS[2026]
   return (
     <>
       <p>
         Two of the best tax breaks in big tech have terrible names: the <strong>Mega Backdoor Roth</strong> and the <strong>Backdoor Roth IRA</strong>. Neither is a
-        shady loophole — both are standard IRS-recognized paths for moving money into Roth accounts when normal limits get in your way.
+        shady loophole — both are completely legal, IRS-recognized two-step workarounds for getting money into Roth accounts when normal limits lock high earners out.
       </p>
 
-      <h2>The Mega Backdoor Roth (inside your 401(k))</h2>
+      <h2>What "Backdoor" means in plain English</h2>
       <p>
-        <Fact /> Your {usd(l.employee401k)} ({DEFAULT_YEAR}) 401(k) limit is only the <em>employee deferral</em> cap (IRC §402(g)). There is a much larger container
-        around it: the <Term def="Total annual additions to a 401(k) from employee deferrals, employer match, and after-tax contributions combined.">IRC §415(c) total limit</Term>{' '}
-        of <strong>{usd(l.total415c)}</strong> in {DEFAULT_YEAR}.
-        <Cite id="irs-415c" />
+        <Fact /> Normally, the IRS blocks high earners from contributing directly to a Roth IRA (and caps regular 401(k) deferrals at {usd(l.employee401k)}). A
+        "backdoor" uses two rules that have <em>no income limit</em>:
+      </p>
+      <ol>
+        <li>Put after-tax money into a Traditional bucket (no income limit).</li>
+        <li>Immediately move ("convert") it into a Roth bucket (converting also has no income limit).</li>
+      </ol>
+      <p>
+        Because you already paid income tax on that money, converting it triggers <strong>$0 in extra tax</strong> (as long as it hasn't earned investment gains yet) —
+        and from that point forward, it grows 100% tax-free forever.
+      </p>
+
+      <h2>1. The Mega Backdoor Roth (inside your 401(k))</h2>
+      <p>
+        <Fact /> A 401(k) actually has <strong>three separate buckets</strong> inside it: <strong>Pre-tax</strong>, <strong>Roth</strong>, and{' '}
+        <strong>Traditional after-tax</strong>. Your {usd(l.employee401k)} ({DEFAULT_YEAR}) limit only caps Pre-tax + Roth combined (IRC §402(g)). Around it sits a much
+        larger ceiling: the{' '}
+        <Term def="Total annual additions to a 401(k) per employer plan per year from employee deferrals, employer match, and after-tax contributions combined.">
+          IRC §415(c) total limit
+        </Term>{' '}
+        of <strong>{usd(l26.total415c)}</strong> for 2026 and <strong>{usd(l.total415c)}</strong> for {DEFAULT_YEAR}.
+        <Cite id="irs-415c" /> Once your deferrals + match + after-tax contributions hit that cap, that employer's 401(k) is full for the calendar year.
       </p>
       <p>
-        If your employer's plan allows <strong>after-tax 401(k)</strong> contributions <em>and</em> either in-plan Roth conversion or in-service rollovers (Google,
-        Meta, Microsoft, Apple, Amazon, and Netflix are all reported to offer this — verify in your portal), you can fill the leftover space and immediately convert it to
-        Roth.
+        If your employer's plan allows <strong>Traditional after-tax</strong> contributions <em>and</em> either in-plan Roth conversion or in-service rollovers (Google
+        at Vanguard, Meta, Microsoft, Apple, Amazon, and Netflix are all reported to offer this — verify in your portal), you can fill the leftover space and convert it
+        to Roth.
         <Cite id="bogleheads-mega" />
         <Cite id="irs-notice-2014-54" />
       </p>
@@ -194,31 +213,104 @@ function Lesson() {
       <MegaBackdoorFlow />
 
       <Block kind="warn">
-        <strong>Convert immediately!</strong> After-tax contributions sitting unconverted grow <em>taxable</em> (earnings are taxed as ordinary income). Turn on automatic
-        in-plan Roth conversion (available at Google and Microsoft) so earnings never build up before conversion.
+        <strong>Check your 401(k) balance breakdown right now!</strong> If you log into Vanguard (or your 401(k) provider) and see money sitting in the{' '}
+        <em>"Traditional after-tax"</em> bucket, you have only done <em>half</em> of the Mega Backdoor. Unconverted after-tax money grows tax-deferred — meaning you
+        will owe ordinary income tax on all the investment growth. Call your provider (or use the online conversion setting) to convert it into your{' '}
+        <strong>Roth 401(k)</strong> (in-plan conversion) or roll it out to your <strong>Roth IRA</strong> (in-service rollover), and turn on{' '}
+        <strong>auto-convert</strong> so every future after-tax paycheck turns into Roth immediately.
       </Block>
 
-      <h2>The Backdoor Roth IRA (when you earn too much)</h2>
+      <h2>2. The Regular Backdoor Roth IRA (separate limit!)</h2>
       <p>
-        <Fact /> Direct Roth IRA contributions phase out between {usd(l.rothPhaseSingle[0], { compact: true })} and {usd(l.rothPhaseSingle[1], { compact: true })} MAGI
-        (single, {DEFAULT_YEAR}).
-        <Cite id="irs-roth-ira" /> The workaround is two legal steps that have no income limit:
+        <Fact /> Your IRA has a <strong>completely separate {usd(l.ira)} annual limit</strong> ({usd(l.ira + l.iraCatchUp)} if age 50+) that has <em>nothing to do</em>{' '}
+        with your {usd(l26.total415c)} / {usd(l.total415c)} 401(k) cap. Even if your 401(k) is 100% full for the year, you can still do a regular Backdoor Roth IRA at
+        your brokerage (e.g., Fidelity, Vanguard, or Schwab) — and you have until <strong>Tax Day (April 15 of the following year)</strong> to make the prior-year
+        contribution (for example, until April 15, 2027 for your 2026 contribution).
+        <Cite id="irs-ira-overview" />
+      </p>
+      <p>
+        <Fact /> Direct Roth IRA contributions phase out at {usd(l26.rothPhaseSingle[0], { compact: true })}–{usd(l26.rothPhaseSingle[1], { compact: true })} MAGI for
+        Single filers in 2026 ({usd(l.rothPhaseSingle[0], { compact: true })}–{usd(l.rothPhaseSingle[1], { compact: true })} in {DEFAULT_YEAR}).
+        <Cite id="irs-roth-ira" /> When you earn above that, follow four steps:
       </p>
       <ol>
         <li>
-          Contribute {usd(l.ira)} as a <em>non-deductible</em> contribution to a Traditional IRA.
+          <strong>Check your Traditional IRA balance first:</strong> Make sure it is <strong>$0</strong> (see the pro-rata rule below).
         </li>
-        <li>Convert that Traditional IRA to a Roth IRA (usually the next business day).</li>
         <li>
-          Report the non-deductible basis on <strong>IRS Form 8606</strong> at tax time so you aren't taxed twice.
+          <strong>Deposit {usd(l.ira)} into your Traditional IRA and leave it in cash:</strong> Transfer from your bank as a non-deductible contribution. Do <em>not</em>{' '}
+          invest it yet — wait 1–3 business days for the cash to settle so it doesn't accumulate gains.
+        </li>
+        <li>
+          <strong>Convert the full balance to your Roth IRA, then invest it:</strong> Click <em>Transfer / Convert</em> to move the entire {usd(l.ira)} from Traditional
+          IRA to Roth IRA, then buy your index funds inside the Roth IRA.
+        </li>
+        <li>
+          <strong>File IRS Form 8606 at tax time:</strong> Attach Form 8606 to your tax return (your tax software or CPA handles this) so the IRS knows you already paid
+          tax on that {usd(l.ira)} and won't tax it twice.
           <Cite id="irs-form-8606" />
         </li>
       </ol>
 
+      <h2>Side-by-side: Backdoor Roth IRA vs. Mega Backdoor Roth</h2>
+      <div className="table-scroll">
+        <table className="data">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Backdoor Roth IRA (e.g., Fidelity)</th>
+              <th>Mega Backdoor Roth (e.g., Vanguard 401k)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2026 annual limit</td>
+              <td className="num">{usd(l26.ira)} ({usd(l26.ira + l26.iraCatchUp)} if 50+)</td>
+              <td className="num">{usd(l26.total415c)} total incl. match</td>
+            </tr>
+            <tr>
+              <td>2027 annual limit</td>
+              <td className="num">{usd(l.ira)} ({usd(l.ira + l.iraCatchUp)} if 50+)</td>
+              <td className="num">{usd(l.total415c)} total incl. match</td>
+            </tr>
+            <tr>
+              <td>Separate limits?</td>
+              <td colSpan={2}>Yes — maxing your 401(k) does not reduce or block your IRA limit.</td>
+            </tr>
+            <tr>
+              <td>Contribution deadline</td>
+              <td>Tax Day (April 15 of next year)</td>
+              <td>December 31 (via payroll deductions)</td>
+            </tr>
+            <tr>
+              <td>Step 1 (Money in)</td>
+              <td>Deposit cash into Traditional IRA (leave in cash until settled)</td>
+              <td>Payroll deductions into Traditional after-tax 401(k)</td>
+            </tr>
+            <tr>
+              <td>Step 2 (The "Backdoor")</td>
+              <td>Transfer/convert to Roth IRA, then invest</td>
+              <td>Convert to Roth 401(k) in-plan or roll out to Roth IRA (turn on auto-convert)</td>
+            </tr>
+            <tr>
+              <td>Key tax form</td>
+              <td>Form 8606 (reports non-deductible basis)</td>
+              <td>Form 1099-R (issued by 401(k) provider)</td>
+            </tr>
+          </tbody>
+          <caption>
+            Table 6.1 — Comparing the two backdoor Roth paths. Sources: IRS
+            <Cite id="irs-415c" />, IRS Form 8606
+            <Cite id="irs-form-8606" />, Bogleheads
+            <Cite id="bogleheads-mega" />.
+          </caption>
+        </table>
+      </div>
+
       <h2>Watch out for the pro-rata rule</h2>
       <p>
-        <Fact /> You cannot cherry-pick just the new non-deductible dollars when converting. The IRS treats all of your Traditional, SEP, and SIMPLE IRAs as one big
-        bucket on December 31 and taxes your conversion proportionally.
+        <Fact /> For the regular Backdoor Roth IRA, you cannot cherry-pick just the new non-deductible dollars when converting. The IRS treats all of your Traditional,
+        SEP, and SIMPLE IRAs as one big bucket on December 31 and taxes your conversion proportionally.
         <Cite id="irs-form-8606" />
         <Cite id="bogleheads-backdoor" />
       </p>
@@ -226,16 +318,17 @@ function Lesson() {
       <ProRataExample />
 
       <Block kind="strategy">
-        Have a leftover Traditional IRA from an old job? Check if your current 401(k) accepts "reverse rollovers" — moving that pre-tax IRA into your 401(k) clears your
-        IRA balance to $0 before December 31 and makes the Backdoor Roth clean.
+        Have a leftover Traditional IRA from an old job's 401(k) rollover? Pause before doing a Backdoor Roth IRA. Ask your current 401(k) provider (such as Vanguard) if
+        your plan accepts a <strong>roll-in ("reverse rollover")</strong> from your Traditional IRA — emptying your Traditional IRA back to $0 before December 31 clears
+        the pro-rata trap.
       </Block>
 
       <KeyPoints
         items={[
-          `Mega backdoor room = ${usd(l.total415c)} − your deferral − employer match ($36,750 at Google in 2027).`,
-          'Turn on automatic in-plan Roth conversion so after-tax money does not accumulate taxable earnings.',
-          'Backdoor Roth IRA: non-deductible Traditional IRA → convert to Roth → file Form 8606.',
-          'Keep Traditional/SEP/SIMPLE IRA balances at $0 on Dec 31 to avoid the pro-rata tax.',
+          `401(k) §415(c) (${usd(l26.total415c)} in 2026 / ${usd(l.total415c)} in 2027) and IRA (${usd(l.ira)}) are completely separate limits — hitting your 401(k) cap never blocks a Backdoor Roth IRA.`,
+          'Check your 401(k) balance breakdown: money sitting in "Traditional after-tax" is only half-done — convert it to Roth and turn on auto-convert.',
+          'Backdoor Roth IRA: verify $0 Traditional IRA → deposit cash (until April 15) → convert once settled → invest → file Form 8606.',
+          'Keep Traditional/SEP/SIMPLE IRA balances at $0 on Dec 31 (via a 401(k) roll-in if needed) to avoid the pro-rata tax.',
         ]}
       />
     </>
@@ -248,7 +341,7 @@ export const unit6: Unit = {
   blurb: 'The $75,000 container, after-tax conversions, and the pro-rata trap.',
   minutes: 12,
   accent: 'var(--lavender)',
-  sources: ['irs-415c', 'bogleheads-mega', 'skloff-google', 'irs-notice-2014-54', 'irs-roth-ira', 'irs-form-8606', 'bogleheads-backdoor'],
+  sources: ['irs-415c', 'bogleheads-mega', 'skloff-google', 'irs-notice-2014-54', 'irs-ira-overview', 'irs-roth-ira', 'irs-form-8606', 'bogleheads-backdoor'],
   Lesson,
   quiz: [
     {
